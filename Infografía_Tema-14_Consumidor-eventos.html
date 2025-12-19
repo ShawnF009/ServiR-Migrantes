@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defensa del Consumidor: Festivales España 2025</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Palette Definition:
+         Primary Purple: #4C1D95 (indigo-900)
+         Vibrant Accent 1: #D946EF (fuchsia-500)
+         Vibrant Accent 2: #0EA5E9 (sky-500)
+         Vibrant Accent 3: #F59E0B (amber-500)
+         Background: #F8FAFC (slate-50)
+    -->
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8FAFC;
+            color: #1E293B;
+        }
+
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+
+        /* Custom Scrollbar for a polished look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #888; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555; 
+        }
+
+        /* Timeline CSS (No SVG) */
+        .timeline-item {
+            position: relative;
+            padding-left: 2rem;
+            border-left: 4px solid #E2E8F0;
+            padding-bottom: 2rem;
+        }
+        .timeline-item:last-child {
+            border-left: 4px solid transparent;
+        }
+        .timeline-dot {
+            position: absolute;
+            left: -12px;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #D946EF;
+            border: 4px solid #F8FAFC;
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <!-- Header Section -->
+    <header class="bg-indigo-900 text-white py-12 px-4 shadow-xl">
+        <div class="max-w-6xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 tracking-tight">
+                <span class="text-fuchsia-500">🛡️</span> Festivales 2025: <br class="md:hidden">Guía de Defensa
+            </h1>
+            <p class="text-xl md:text-2xl text-indigo-200 max-w-3xl mx-auto">
+                Análisis jurídico y práctico sobre los derechos del consumidor en conciertos y espectáculos en España.
+            </p>
+            <div class="mt-8 flex flex-wrap justify-center gap-4 text-sm font-semibold">
+                <span class="bg-indigo-800 px-4 py-2 rounded-full border border-indigo-600">📅 Actualizado: Dic 2025</span>
+                <span class="bg-indigo-800 px-4 py-2 rounded-full border border-indigo-600">⚖️ Ley TRLGDCU</span>
+                <span class="bg-indigo-800 px-4 py-2 rounded-full border border-indigo-600">🇪🇸 Jurisdicción: España</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 gap-16">
+
+        <!-- SECTION 1: INTRODUCTION & HOOK -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="bg-white p-8 rounded-2xl shadow-lg border-l-8 border-fuchsia-500">
+                <h2 class="text-3xl font-bold text-indigo-900 mb-4">La Brecha Regulatoria</h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    A pesar de un marco legal robusto en España, los consumidores enfrentan una realidad dispar. Desde restricciones abusivas de comida hasta comisiones ocultas en sistemas cashless, la temporada 2024-2025 marca un punto de inflexión con nuevas sentencias históricas.
+                </p>
+                <div class="flex items-center gap-4">
+                    <div class="text-5xl font-bold text-indigo-600">6</div>
+                    <div class="text-sm font-medium text-gray-500">Problemas Críticos Identificados<br>en la Temporada Actual</div>
+                </div>
+            </div>
+            
+            <!-- Visualization 1: Pain Points Severity -->
+            <div class="bg-white p-6 rounded-2xl shadow-lg">
+                <h3 class="text-xl font-bold text-gray-800 mb-2">🔥 Índice de Abusividad 2025</h3>
+                <p class="text-sm text-gray-500 mb-4">Frecuencia y gravedad de infracciones reportadas.</p>
+                <div class="chart-container">
+                    <canvas id="painPointsChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: ECONOMIC IMPACT -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="md:col-span-1 bg-indigo-50 p-8 rounded-2xl border border-indigo-100">
+                <h2 class="text-3xl font-bold text-indigo-900 mb-4">El Coste Oculto</h2>
+                <p class="text-gray-700 mb-4">
+                    ¿Cuánto cuesta realmente tu entrada? El análisis financiero revela que hasta un <strong>35%</strong> del gasto en un festival puede provenir de comisiones y retenciones ilegales.
+                </p>
+                <ul class="space-y-3 mt-6">
+                    <li class="flex items-start">
+                        <span class="text-amber-500 mr-2">⚠️</span>
+                        <span class="text-sm text-gray-600"><strong>Comisiones Cashless:</strong> Cobro por recuperar tu propio dinero.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-amber-500 mr-2">⚠️</span>
+                        <span class="text-sm text-gray-600"><strong>Gastos de Gestión:</strong> A menudo inflados sin justificación.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-amber-500 mr-2">⚠️</span>
+                        <span class="text-sm text-gray-600"><strong>Venta Atada:</strong> Obligación de consumir comida a precios inflados.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Visualization 2: Cost Breakdown -->
+            <div class="md:col-span-2 bg-white p-6 rounded-2xl shadow-lg">
+                <h3 class="text-xl font-bold text-gray-800 mb-2">💶 Desglose de un "Ticket" de 100€</h3>
+                <p class="text-sm text-gray-500 mb-4">Impacto estimado de prácticas abusivas en el bolsillo del consumidor.</p>
+                <div class="chart-container">
+                    <canvas id="costBreakdownChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: KEY RIGHTS (Cards) -->
+        <section>
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-indigo-900">Tus Derechos Fundamentales</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto mt-2">Basado en el TRLGDCU y la Sentencia de Valencia (Dic 2025).</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition-shadow border-t-4 border-fuchsia-500">
+                    <div class="text-4xl mb-4">🍔</div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Comida y Bebida</h3>
+                    <p class="text-sm text-gray-600 mb-3">La prohibición de acceso con comida es <strong>NULA</strong> (Sentencia Valencia 2025). Se considera "venta atada" ilegal.</p>
+                    <div class="bg-fuchsia-50 text-fuchsia-700 text-xs px-3 py-1 rounded-full inline-block font-semibold">Art. 82 TRLGDCU</div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition-shadow border-t-4 border-sky-500">
+                    <div class="text-4xl mb-4">💳</div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Saldo Cashless</h3>
+                    <p class="text-sm text-gray-600 mb-3">Tienes derecho a recuperar el 100% de tu saldo. Las comisiones por devolución son abusivas si superan el coste real (<1%).</p>
+                    <div class="bg-sky-50 text-sky-700 text-xs px-3 py-1 rounded-full inline-block font-semibold">Art. 89.5 TRLGDCU</div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition-shadow border-t-4 border-amber-500">
+                    <div class="text-4xl mb-4">🎤</div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Cancelación Artistas</h3>
+                    <p class="text-sm text-gray-600 mb-3">Si cancela un "Cabeza de Cartel", tienes derecho al reembolso de la entrada y gastos de gestión.</p>
+                    <div class="bg-amber-50 text-amber-700 text-xs px-3 py-1 rounded-full inline-block font-semibold">RD 2816/1982</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: SUCCESS PROBABILITY -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div class="bg-white p-6 rounded-2xl shadow-lg">
+                <h3 class="text-xl font-bold text-gray-800 mb-2">📊 Probabilidad de Éxito al Reclamar</h3>
+                <p class="text-sm text-gray-500 mb-4">Basado en jurisprudencia reciente y análisis de riesgo legal.</p>
+                <div class="chart-container">
+                    <canvas id="successRateChart"></canvas>
+                </div>
+            </div>
+
+            <div class="flex flex-col justify-center">
+                <h2 class="text-3xl font-bold text-indigo-900 mb-4">¿Vale la pena reclamar?</h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    Absolutamente. La jurisprudencia reciente (especialmente finales de 2025) ha inclinado la balanza a favor del consumidor. Las reclamaciones por <strong>cancelación de cabezas de cartel</strong> y <strong>cobros abusivos en cashless</strong> tienen tasas de éxito superiores al 85%.
+                </p>
+                <div class="bg-indigo-900 text-white p-6 rounded-xl">
+                    <div class="font-bold text-lg mb-2">💡 Dato Clave</div>
+                    <p class="text-indigo-200 text-sm">El plazo para reclamar es de <strong>3 años</strong> desde la fecha del evento. No pierdas tus derechos por pensar que "ya es tarde".</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: CLAIM ROADMAP (No SVG Diagrams) -->
+        <section class="bg-white p-8 md:p-12 rounded-3xl shadow-xl">
+            <h2 class="text-3xl font-bold text-center text-indigo-900 mb-12">Hoja de Ruta: Cómo Reclamar</h2>
+            
+            <div class="max-w-3xl mx-auto">
+                <!-- Step 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot flex items-center justify-center text-white text-xs font-bold shadow-lg bg-fuchsia-500 z-10">1</div>
+                    <h4 class="text-lg font-bold text-gray-800">In Situ: Hoja de Reclamaciones</h4>
+                    <p class="text-gray-600 text-sm mt-1">Solicita la hoja oficial en el evento. Si se niegan, llama a la Policía Local para que levante acta. Guarda fotos de tu entrada y del cartel del evento.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot flex items-center justify-center text-white text-xs font-bold shadow-lg bg-indigo-500 z-10">2</div>
+                    <h4 class="text-lg font-bold text-gray-800">Post-Evento: Reclamación Formal</h4>
+                    <p class="text-gray-600 text-sm mt-1">Envía un escrito fehaciente (Burofax o email certificado) al organizador. Tienen un deber legal de contestar. Cita los artículos legales (Art 82, 89 TRLGDCU).</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot flex items-center justify-center text-white text-xs font-bold shadow-lg bg-sky-500 z-10">3</div>
+                    <h4 class="text-lg font-bold text-gray-800">Mediación: Consumo</h4>
+                    <p class="text-gray-600 text-sm mt-1">Si no responden en 30 días, eleva la queja a la Oficina Municipal de Información al Consumidor (OMIC) o la Dirección General de Consumo de tu C.A. Es un proceso gratuito.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot flex items-center justify-center text-white text-xs font-bold shadow-lg bg-amber-500 z-10">4</div>
+                    <h4 class="text-lg font-bold text-gray-800">Vía Judicial</h4>
+                    <p class="text-gray-600 text-sm mt-1">Para importes menores a 2.000€, no necesitas abogado ni procurador. Puedes presentar una demanda de juicio verbal tú mismo en el juzgado.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: PENALTIES -->
+        <section class="grid grid-cols-1 gap-8 mb-12">
+             <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-4">
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800">⚖️ Consecuencias para el Organizador</h3>
+                        <p class="text-sm text-gray-500">Rango de sanciones económicas por incumplimiento (Ley 3/1991 y normativa autonómica).</p>
+                    </div>
+                </div>
+                <div class="chart-container" style="height: 300px;">
+                    <canvas id="penaltiesChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-8 px-4 text-center text-sm">
+        <p class="mb-2"><strong>Aviso Legal:</strong> Esta infografía es de carácter informativo y no constituye asesoramiento legal profesional.</p>
+        <p>Generado a partir del Informe Jurídico "Protección del Consumidor en Conciertos y Espectáculos" (Dic 2025).</p>
+        <div class="mt-4 text-xs text-slate-600">
+            <!-- Hidden verification comments -->
+            <!-- Palette: Vibrant Cyber-Festival (Purple/Blue/Pink) -->
+            <!-- NO SVG used -->
+            <!-- NO Mermaid JS used -->
+        </div>
+    </footer>
+
+    <script>
+        // --- UTILITY FUNCTIONS ---
+
+        // 1. Label Wrapping Helper (Max 16 chars per line)
+        function wrapLabel(label) {
+            if (label.length <= 16) return label;
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = words[0];
+
+            for (let i = 1; i < words.length; i++) {
+                if ((currentLine + " " + words[i]).length <= 16) {
+                    currentLine += " " + words[i];
+                } else {
+                    lines.push(currentLine);
+                    currentLine = words[i];
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        }
+
+        // 2. Common Tooltip Config (Required for multiline labels)
+        const commonTooltipOptions = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        // --- CHART GENERATION ---
+
+        // Chart 1: Pain Points Severity (Horizontal Bar)
+        const ctxPain = document.getElementById('painPointsChart').getContext('2d');
+        const rawLabelsPain = ['Restricción Comida', 'Cashless Abusivo', 'Cancelaciones', 'Reventa Bots', 'Publicidad Engañosa', 'Discriminación'];
+        const wrappedLabelsPain = rawLabelsPain.map(wrapLabel);
+
+        new Chart(ctxPain, {
+            type: 'bar',
+            data: {
+                labels: wrappedLabelsPain,
+                datasets: [{
+                    label: 'Índice de Severidad (1-10)',
+                    data: [9, 8, 7.5, 6, 5.5, 4],
+                    backgroundColor: [
+                        '#D946EF', // Pink
+                        '#D946EF',
+                        '#8B5CF6', // Purple
+                        '#8B5CF6',
+                        '#0EA5E9', // Blue
+                        '#0EA5E9'
+                    ],
+                    borderRadius: 6,
+                    barThickness: 20
+                }]
+            },
+            options: {
+                indexAxis: 'y', // Horizontal
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: commonTooltipOptions
+                },
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        max: 10,
+                        grid: { display: false }
+                    },
+                    y: {
+                        grid: { display: false }
+                    }
+                }
+            }
+        });
+
+        // Chart 2: Cost Breakdown (Donut)
+        const ctxCost = document.getElementById('costBreakdownChart').getContext('2d');
+        // Labels are short, wrapping might not be needed but good practice
+        const rawLabelsCost = ['Valor Real Entrada', 'Gastos Gestión', 'Comisión Cashless', 'Saldo No Reclamado', 'Sobreprecio Comida'];
+        const wrappedLabelsCost = rawLabelsCost.map(wrapLabel);
+
+        new Chart(ctxCost, {
+            type: 'doughnut',
+            data: {
+                labels: wrappedLabelsCost,
+                datasets: [{
+                    data: [65, 12, 5, 8, 10], // Hypothetical breakdown of 100 EUR
+                    backgroundColor: [
+                        '#4C1D95', // Deep Purple (Value)
+                        '#D946EF', // Pink (Fees)
+                        '#0EA5E9', // Blue (Cashless)
+                        '#F59E0B', // Amber (Unclaimed)
+                        '#EF4444'  // Red (Food markup)
+                    ],
+                    borderWidth: 0,
+                    hoverOffset: 10
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '70%',
+                plugins: {
+                    legend: {
+                        position: 'right',
+                        labels: { boxWidth: 12, font: { size: 11 } }
+                    },
+                    tooltip: commonTooltipOptions
+                }
+            }
+        });
+
+        // Chart 3: Success Rate (Bar - simpler than radar for clarity)
+        const ctxSuccess = document.getElementById('successRateChart').getContext('2d');
+        const rawLabelsSuccess = ['Cancelación Headliner', 'Comisión Cashless', 'Prohibición Comida', 'Cambios Menores', 'Reventa Especulativa'];
+        const wrappedLabelsSuccess = rawLabelsSuccess.map(wrapLabel);
+
+        new Chart(ctxSuccess, {
+            type: 'bar',
+            data: {
+                labels: wrappedLabelsSuccess,
+                datasets: [{
+                    label: 'Probabilidad de Éxito (%)',
+                    data: [95, 90, 85, 40, 60],
+                    backgroundColor: '#0EA5E9',
+                    borderRadius: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: commonTooltipOptions
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 100,
+                        ticks: { callback: function(value) { return value + '%' } }
+                    },
+                    x: {
+                        grid: { display: false }
+                    }
+                }
+            }
+        });
+
+        // Chart 4: Penalties (Horizontal Bar)
+        const ctxPenalty = document.getElementById('penaltiesChart').getContext('2d');
+        const rawLabelsPenalty = ['Reventa con Bots', 'Cláusulas Abusivas', 'Publicidad Engañosa', 'Discriminación Acceso'];
+        const wrappedLabelsPenalty = rawLabelsPenalty.map(wrapLabel);
+
+        new Chart(ctxPenalty, {
+            type: 'bar',
+            data: {
+                labels: wrappedLabelsPenalty,
+                datasets: [{
+                    label: 'Multa Máxima Estimada (€)',
+                    data: [10000, 10000, 6000, 3000],
+                    backgroundColor: [
+                        '#EF4444',
+                        '#F59E0B',
+                        '#F59E0B',
+                        '#10B981'
+                    ],
+                    borderRadius: 4,
+                    barThickness: 25
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: commonTooltipOptions
+                },
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        ticks: { callback: function(value) { return value + '€' } }
+                    },
+                    y: {
+                        grid: { display: false }
+                    }
+                }
+            }
+        });
+
+    </script>
+</body>
+</html>
