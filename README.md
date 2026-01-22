@@ -4,7 +4,7 @@
 
 ---
 
-linea de prueba
+linea de prueba Antonio
 
 ## Descripción Técnica
 PWA (Next.js) + Backend (FastAPI), IA RAG con Neo4j y VectorDB, pasarela de pagos sandbox y gamificación para incentivar onboarding. Proyecto orientado a despliegue piloto (R2) y escalado.
